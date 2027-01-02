@@ -364,8 +364,15 @@ export default function Login({ onLogin }) {
           </div>
         </div>
         <div className="login__form-container">
-          <h1>Casa em dia</h1>
-          <h2 className="login__form__title">Login</h2>
+          <Link
+            to="/"
+            className="login__close"
+            aria-label="Voltar à página inicial"
+          >
+            ×
+          </Link>
+          <h1 className="login__form__title">Casa em dia</h1>
+          <h2 className="login__form__subtitle">Login</h2>
           <form
             className="login__form"
             name="login-form"

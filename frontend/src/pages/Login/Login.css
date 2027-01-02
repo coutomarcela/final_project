@@ -99,10 +99,18 @@
 
 .login__form__title {
   font-family: var(--font-heading);
+  font-weight: 700;
+  color:#2e2e2e
+}
+
+.login__form__subtitle {
+  font-family: var(--font-heading);
   font-size: 24px;
   font-weight: 700;
   margin-bottom: 20px;
+  margin-top: 5px;
   text-align: center;
+  color:#2e2e2e
 }
 
 .login__input {
@@ -115,6 +123,7 @@
 
 .login__button {
   width: 100%;
+  color:#222;
   padding: 14px;
   background-color: #ffc644;
   border: 2px solid #222;
@@ -133,10 +142,26 @@
   margin-top: 20px;
   text-align: center;
   font-size: 14px;
+  color:#222
 }
 
 .register__link {
   text-decoration: none;
   font-weight: 700;
   color: #000;
+}
+
+.login__close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 32px;
+  line-height: 1;
+  color: #222;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.login__close:hover {
+  opacity: 0.6;
 }
