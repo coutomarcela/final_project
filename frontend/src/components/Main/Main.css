@@ -1,7 +1,8 @@
 .main {
   display: flex;
   width: 100%;
-  min-height: 600px;
+  flex: 1;
+  min-height: 0;
 }
 
 .main-text {
@@ -13,7 +14,7 @@
 .main-text-title {
   margin: 84px 183px 20px 43px;
   font-family: Inter, sans-serif;
-  font-size: 68px;
+  font-size: 65px;
   font-weight: 700;
   line-height: 75px;
 }
@@ -23,8 +24,8 @@
   margin-bottom: 84px;
   margin-right: 46px;
   font-family: Inter, sans-serif;
-  font-size: 28px;
-  font-weight: 500;
+  font-size: 25px;
+  font-weight: 400;
 }
 
 .main-text-subtitle span {
@@ -37,15 +38,18 @@
   width: 40%;
   display: flex;
   flex-direction: column;
+  min-height: 0;
 }
 
 .illustration-top {
   flex: 3;
+  min-height: 0;
   background-color: #6685ed;
 }
 
 .illustration-bottom {
   flex: 2;
+  min-height: 0;
   display: flex;
 }
 

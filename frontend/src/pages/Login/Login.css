@@ -1,0 +1,142 @@
+.login__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+}
+
+.login__background {
+  position: absolute;
+  inset: 24px;
+  border: 2px solid black;
+  bottom: 0;
+  z-index: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
+
+.login__panel {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login__panel--yellow {
+  background-color: #ffd45c;
+  border-right: 2px solid #222;
+  border-bottom: 2px solid #222;
+}
+
+.login__washing-machine {
+  width: 45%;
+  max-width: 220px;
+  object-fit: contain;
+  height: auto;
+  transform: translateX(-25%);
+}
+
+.login__panel--blue {
+  background-color: #6986f4;
+  border-bottom: 2px solid #222;
+}
+
+.login__vacuum {
+  width: 55%;
+  max-width: 280px;
+  height: auto;
+  transform: translateX(25%);
+}
+
+.login__panel--pink {
+  background-color: #ffa2ac;
+  border-right: 2px solid #222;
+}
+
+.login__shopping-bag {
+  width: 50%;
+  max-width: 240px;
+  height: auto;
+  transform: translateX(-25%);
+}
+.login__panel--green {
+  background-color: #39caa5;
+}
+
+.login__hammer {
+  width: 42%;
+  max-width: 210px;
+  height: auto;
+  transform: translate(25%, 10%);
+}
+
+.login__form-container {
+  width: 400px;
+  min-height: 40px;
+  background-color: var(--color-surface);
+  border: 2px solid #222;
+  border-radius: 8px;
+  padding: 20px;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  justify-self: center;
+  box-shadow: 8px 8px 0px 0px #222;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login__form__title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login__input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #222;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.login__button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ffc644;
+  border: 2px solid #222;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login__button:hover {
+  background-color: #480058;
+  color: var(--color-background);
+}
+
+.register__redirection {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.register__link {
+  text-decoration: none;
+  font-weight: 700;
+  color: #000;
+}
